@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio | Muhammad Iqbal Pratama</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <style>
+        /* Font kustom dari Google Fonts */
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+        /* Definisikan warna kustom untuk biru dongker */
+        .bg-navy-dark { background-color: #0a192f; }
+        .bg-navy-light { background-color: #112240; }
+        .text-light-slate { color: #ccd6f6; }
+        .text-slate { color: #8892b0; }
+        .text-accent { color: #64ffda; }
+        .border-accent { border-color: #64ffda; }
+        .hover\:text-accent:hover { color: #64ffda; }
+        .hover\:bg-accent-transparent:hover { background-color: rgba(100, 255, 218, 0.1); }
+        .focus-ring-accent:focus { ring-color: #64ffda; }
+    </style>
+</head>
+<body class="bg-navy-dark text-slate">
+
+    <header class="bg-navy-light shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-light-slate md:ml-12">
+                MuhammadIqbal
+            </a>
+            <div class="hidden md:flex space-x-8">
+                <a href="#beranda" class="hover:text-accent transition duration-300">Beranda</a>
+                <a href="#tentang" class="hover:text-accent transition duration-300">Tentang Saya</a>
+                <a href="#portfolio" class="hover:text-accent transition duration-300">Portfolio</a>
+                <a href="#kontak" class="hover:text-accent transition duration-300">Kontak</a>
+            </div>
+            <div class="md:hidden">
+                <button id="menu-btn" class="text-light-slate focus:outline-none">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+                </button>
+            </div>
+        </nav>
+        <div id="menu" class="hidden md:hidden bg-navy-light">
+            <a href="#beranda" class="block py-2 px-4 text-sm hover:bg-navy-dark hover:text-accent">Beranda</a>
+            <a href="#tentang" class="block py-2 px-4 text-sm hover:bg-navy-dark hover:text-accent">Tentang Saya</a>
+            <a href="#portfolio" class="block py-2 px-4 text-sm hover:bg-navy-dark hover:text-accent">Portfolio</a>
+            <a href="#kontak" class="block py-2 px-4 text-sm hover:bg-navy-dark hover:text-accent">Kontak</a>
+        </div>
+    </header>
+
+    <main>
+        <section id="beranda" class="min-h-screen flex items-center bg-navy-dark">
+            <div class="container mx-auto px-6 flex flex-col-reverse md:flex-row items-center justify-between gap-12">
+                <div class="md:w-3/5 text-center md:text-left md:ml-12">
+                    <p class="text-accent text-lg">Halo, nama saya</p>
+                    <h1 class="text-4xl md:text-7xl font-bold text-light-slate mt-2">Muhammad Iqbal Pratama.</h1>
+                    <h2 class="text-4xl md:text-4xl font-bold text-slate mt-2">Elektro & Sistem Informasi.</h2>
+                    <p class="mt-6 text-lg max-w-2xl mx-auto md:mx-0">
+                        Mau ngoding tapi malas, tapi mau 😁
+                    </p>
+                    <a href="#kontak" class="mt-8 inline-block border-2 border-accent text-accent font-bold py-3 px-6 rounded hover:bg-accent-transparent transition duration-300">
+                        Hubungi Saya
+                    </a>
+                </div>
+                <div class="md:w-2/5 flex flex-col items-center">
+                    <div class="relative group w-64 h-64 md:w-80 md:h-80">
+                        <div class="absolute -inset-0.5 bg-gradient-to-r from-green-400 to-blue-500 rounded-full blur opacity-75 group-hover:opacity-100 transition duration-1000 group-hover:duration-200 animate-tilt"></div>
+                        <img src="WhatsApp Image 2024-07-08 at 19.52.15.jpeg" alt="Foto Muhammad Iqbal Pratama" class="relative rounded-full shadow-lg mx-auto w-full h-full object-cover">
+                    </div>
+                    <div class="mt-8 flex space-x-6">
+                        <a href="https://github.com/muhiqballz" target="_blank" rel="noopener noreferrer" class="text-slate hover:text-accent transition-colors duration-300">
+                            <span class="sr-only">GitHub</span>
+                            <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12 2C6.477 2 2 6.477 2 12c0 4.418 2.865 8.168 6.839 9.492.5.092.682-.217.682-.482 0-.237-.009-.868-.014-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.031-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.378.203 2.398.1 2.651.64.7 1.03 1.595 1.03 2.688 0 3.848-2.338 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.001 10.001 0 0022 12c0-5.523-4.477-10-10-10z" clip-rule="evenodd" /></svg>
+                        </a>
+                        <a href="https://www.instagram.com/muhiqballz?igsh=ZzdzNmhlbDZ1aWQ0" target="_blank" rel="noopener noreferrer" class="text-slate hover:text-accent transition-colors duration-300">
+                            <span class="sr-only">Instagram</span>
+                            <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.88 1.44 1.44 0 000-2.88z" /></svg>
+                        </a>
+                        <a href="https://www.linkedin.com/in/muhammad-iqbal-pratama-a30390318?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" rel="noopener noreferrer" class="text-slate hover:text-accent transition-colors duration-300">
+                            <span class="sr-only">LinkedIn</span>
+                            <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" /></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="tentang" class="py-20 bg-navy-light">
+            <div class="container mx-auto px-6 max-w-5xl">
+                <h2 class="text-3xl font-bold text-center text-light-slate mb-16">Tentang Saya</h2>
+                <div class="flex flex-col md:flex-row items-center gap-12">
+                    <div class="md:w-1/3 flex flex-col items-center gap-8">
+                        <div class="text-center">
+                            <img src="Logo Unsika 3.png" alt="Logo Universitas Singaperbangsa Karawang" class="w-32 h-32 object-contain mx-auto mb-2">
+                            <p class="font-semibold text-light-slate">Universitas Singaperbangsa K.</p>
+                        </div>
+                        <div class="text-center">
+                            <img src="Logo_HIMSIKA-removebg-preview.png" alt="Logo HIMSIKA" class="w-32 h-32 object-contain mx-auto mb-2">
+                            <p class="font-semibold text-light-slate">HIMSIKA</p>
+                        </div>
+                        <div class="text-center">
+                            <img src="MM2100-LOGO-SMK-Mitra-Industri-MM2100-PNG.png" alt="Logo SMK Mitra Industri MM2100" class="w-32 h-32 object-contain mx-auto mb-2">
+                            <p class="font-semibold text-light-slate">SMK Mitra Industri MM2100</p>
+                        </div>
+                    </div>
+                    <div class="md:w-2/3 text-left">
+                        <p class="text-lg mb-4">
+                            Halo! Nama saya <strong>Muhammad Iqbal Pratama</strong>, seorang mahasiswa aktif semester 4 di <strong>Universitas Singaperbangsa Karawang</strong>, program studi <strong>Sistem Informasi</strong>. Saya juga merupakan alumni dari <strong>SMK Mitra Industri MM2100</strong>, jurusan <strong>Teknik Elektronika Industri</strong>.
+                        </p>
+                        <p class="text-lg mb-4">
+                            Saat ini, saya aktif tergabung dalam <strong>HIMSIKA</strong> (Himpunan Mahasiswa Sistem Informasi) sebagai staf di <strong>Divisi Kominfo (Komunikasi dan Informasi)</strong>, Departemen <strong>Desain</strong>. Di sini saya bertanggung jawab untuk membuat berbagai materi visual dan desain untuk kebutuhan komunikasi himpunan.
+                        </p>
+                        <p class="text-lg mb-4">
+                            Beberapa bidang yang telah saya kuasai dan sedang pelajari:
+                        </p>
+                        <ul class="list-disc list-inside grid grid-cols-2 gap-x-6 gap-y-2 mt-2">
+                            <li>Arduino Uno</li>
+                            <li>Proteus</li>
+                            <li>Autodesk Eagle</li>
+                            <li>MySQL</li>
+                            <li>HTML & CSS</li>
+                            <li>PHP</li>
+                            <li>Canva</li>
+                            <li>Capcut</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="portfolio" class="py-20">
+            <div class="container mx-auto px-6">
+                <h2 class="text-3xl font-bold text-center text-light-slate mb-12">Portfolio</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    
+                    <div class="portfolio-card bg-navy-light rounded-lg shadow-lg overflow-hidden transform hover:-translate-y-2 transition-transform duration-300">
+                        <div class="relative w-full h-72">
+                            <img src="IoT jadi.jpg" alt="Gambar Proyek 1 - Tampilan 1" class="absolute w-full h-full object-cover transition-opacity duration-500 ease-in-out opacity-100">
+                            <img src="Proses.jpg" alt="Gambar Proyek 1 - Tampilan 2" class="absolute w-full h-full object-cover transition-opacity duration-500 ease-in-out opacity-0">
+                            <img src="Screenshot (84).png" alt="Gambar Proyek 1 - Tampilan 3" class="absolute w-full h-full object-cover transition-opacity duration-500 ease-in-out opacity-0">
+                            <img src="Screenshot (129).png" alt="Gambar Proyek 1 - Tampilan 4" class="absolute w-full h-full object-cover transition-opacity duration-500 ease-in-out opacity-0">
+                            <img src="Screenshot (91).png" alt="Gambar Proyek 1 - Tampilan 5" class="absolute w-full h-full object-cover transition-opacity duration-500 ease-in-out opacity-0">
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-light-slate mb-2">Ujikom Projek IoT "Monitoring Suhu & Kelembapan"</h3>
+                            <p class="text-slate mb-4">Monitoring Suhu dan Kelembapan menggunakan ESP8266 dengan interface cayenne.</p>
+                            <a href="#" class="text-accent hover:underline">Lihat Detail →</a>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-card bg-navy-light rounded-lg shadow-lg overflow-hidden transform hover:-translate-y-2 transition-transform duration-300">
+                        <div class="relative w-full h-72">
+                             <img src="Screenshot (1218).png" alt="Gambar Proyek 2 - Tampilan 1" class="absolute w-full h-full object-cover transition-opacity duration-500 ease-in-out opacity-100">
+                             <img src="Screenshot (1142).png" alt="Gambar Proyek 2 - Tampilan 2" class="absolute w-full h-full object-cover transition-opacity duration-500 ease-in-out opacity-0">
+                             <img src="Screenshot (1219).png" alt="Gambar Proyek 2 - Tampilan 3" class="absolute w-full h-full object-cover transition-opacity duration-500 ease-in-out opacity-0">
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-light-slate mb-2">Projek UAS Semester 4</h3>
+                            <p class="text-slate mb-4">Projek UAS dari mata kuliah: Pemrograman berbasis Web, Pemrograman Berorientasi Objek.</p>
+                            <a href="https://github.com/muhiqballz" class="text-accent hover:underline">Lihat GitHub →</a>
+                        </div>
+                    </div>
+
+                    <div class="bg-navy-light rounded-lg shadow-lg overflow-hidden transform hover:-translate-y-2 transition-transform duration-300">
+                        <img src="WhatsApp Image 2025-07-04 at 23.03.10_19a49343.jpg" alt="Company Profile Himsika" class="w-full h-72 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-light-slate mb-2">Company Profile Himsika 2025</h3>
+                            <p class="text-slate mb-4">Sebagai penanggung jawab divisi editor dalam program kerja departemen desain yaitu "company Profile".</p>
+                            <a href="https://youtu.be/Pi14Tc6T9bc?si=aTjXFr9z1jXOFSk9" target="_blank" rel="noopener noreferrer" class="text-accent hover:underline">Tonton di YouTube →</a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="kontak" class="py-20 bg-navy-light">
+            <div class="container mx-auto px-6 max-w-2xl text-center">
+                <h2 class="text-3xl font-bold text-light-slate mb-4">Hubungi Saya</h2>
+                <p class="text-lg text-slate mb-8">
+                    Punya pertanyaan atau tertarik untuk bekerja sama? Silakan isi formulir di bawah ini.
+                </p>
+                <form action="#" method="POST" class="w-full text-left">
+                    <div class="mb-6">
+                        <label for="nama" class="block mb-2 text-sm font-medium text-light-slate">Nama</label>
+                        <input type="text" id="nama" name="nama" class="w-full p-3 bg-navy-dark border border-slate rounded-lg focus:outline-none focus:ring-2 focus-ring-accent text-light-slate" placeholder="Nama Lengkap Anda" required>
+                    </div>
+                    <div class="mb-6">
+                        <label for="email" class="block mb-2 text-sm font-medium text-light-slate">Email</label>
+                        <input type="email" id="email" name="email" class="w-full p-3 bg-navy-dark border border-slate rounded-lg focus:outline-none focus:ring-2 focus-ring-accent text-light-slate" placeholder="email@anda.com" required>
+                    </div>
+                    <div class="mb-6">
+                        <label for="pesan" class="block mb-2 text-sm font-medium text-light-slate">Pesan</label>
+                        <textarea id="pesan" name="pesan" rows="4" class="w-full p-3 bg-navy-dark border border-slate rounded-lg focus:outline-none focus:ring-2 focus-ring-accent text-light-slate" placeholder="Tuliskan pesan Anda di sini..." required></textarea>
+                    </div>
+                    <div class="text-center">
+                        <button type="submit" class="border-2 border-accent text-accent font-bold py-3 px-8 rounded hover:bg-accent-transparent transition duration-300 text-lg">
+                            Kirim Pesan
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-gray-900 py-6">
+        <div class="container mx-auto px-6 text-center text-slate">
+            <p>© 2025 Muhammad Iqbal Pratama.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Script untuk menu mobile
+        const menuBtn = document.getElementById('menu-btn');
+        const menu = document.getElementById('menu');
+        menuBtn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+
+        // Inisialisasi Galeri Gambar setelah halaman dimuat
+        document.addEventListener('DOMContentLoaded', function () {
+            const portfolioCards = document.querySelectorAll('.portfolio-card');
+            portfolioCards.forEach(card => {
+                const images = card.querySelectorAll('.relative img');
+                if (images.length <= 1) return;
+
+                let currentIndex = 0;
+                let intervalId = null;
+
+                const cycleImages = () => {
+                    images[currentIndex].classList.remove('opacity-100');
+                    images[currentIndex].classList.add('opacity-0');
+                    currentIndex = (currentIndex + 1) % images.length;
+                    images[currentIndex].classList.remove('opacity-0');
+                    images[currentIndex].classList.add('opacity-100');
+                };
+
+                card.addEventListener('mouseenter', () => {
+                    intervalId = setInterval(cycleImages, 1500);
+                });
+
+                card.addEventListener('mouseleave', () => {
+                    clearInterval(intervalId);
+                    images.forEach((img, index) => {
+                        img.classList.toggle('opacity-100', index === 0);
+                        img.classList.toggle('opacity-0', index !== 0);
+                    });
+                    currentIndex = 0;
+                });
+            });
+        });
+    </script>
+
+</body>
+</html>
